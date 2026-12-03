@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: vinylstore-postgres
+    environment:
+      POSTGRES_DB: vinylstore
+      POSTGRES_USER: vinylstore
+      POSTGRES_PASSWORD: vinylstore
+    ports:
+      - "5432:5432"
+    volumes:
+      - vinylstore-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vinylstore -d vinylstore"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  vinylstore-postgres-data:

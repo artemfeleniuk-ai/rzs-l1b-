@@ -1,0 +1,267 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed-vinyl-records
+      author: codex
+      changes:
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 1 }
+              - column: { name: album_title, value: "Abbey Road" }
+              - column: { name: artist, value: "The Beatles" }
+              - column: { name: label, value: "Apple Records" }
+              - column: { name: price, valueNumeric: 1899.00 }
+              - column: { name: release_year, valueNumeric: 1969 }
+              - column: { name: genre, value: "Rock" }
+              - column: { name: duration_minutes, valueNumeric: 47 }
+              - column: { name: cover_url, value: "/covers/abbey-road.jpg" }
+              - column: { name: description, value: "Один із найвідоміших альбомів гурту, записаний на студії Abbey Road." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 2 }
+              - column: { name: album_title, value: "Kind of Blue" }
+              - column: { name: artist, value: "Miles Davis" }
+              - column: { name: label, value: "Columbia Records" }
+              - column: { name: price, valueNumeric: 1650.00 }
+              - column: { name: release_year, valueNumeric: 1959 }
+              - column: { name: genre, value: "Jazz" }
+              - column: { name: duration_minutes, valueNumeric: 45 }
+              - column: { name: cover_url, value: "/covers/kind-of-blue.jpg" }
+              - column: { name: description, value: "Впливовий альбом модального джазу з імпровізованими композиціями." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 3 }
+              - column: { name: album_title, value: "The Dark Side of the Moon" }
+              - column: { name: artist, value: "Pink Floyd" }
+              - column: { name: label, value: "Harvest Records" }
+              - column: { name: price, valueNumeric: 2199.00 }
+              - column: { name: release_year, valueNumeric: 1973 }
+              - column: { name: genre, value: "Progressive Rock" }
+              - column: { name: duration_minutes, valueNumeric: 43 }
+              - column: { name: cover_url, value: "/covers/dark-side.jpg" }
+              - column: { name: description, value: "Концептуальний альбом про час, гроші, божевілля та людські емоції." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 4 }
+              - column: { name: album_title, value: "Blue Train" }
+              - column: { name: artist, value: "John Coltrane" }
+              - column: { name: label, value: "Blue Note Records" }
+              - column: { name: price, valueNumeric: 1499.00 }
+              - column: { name: release_year, valueNumeric: 1957 }
+              - column: { name: genre, value: "Jazz" }
+              - column: { name: duration_minutes, valueNumeric: 41 }
+              - column: { name: cover_url, value: "/covers/blue-train.jpg" }
+              - column: { name: description, value: "Ранній шедевр Джона Колтрейна у стилі хард-боп." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 5 }
+              - column: { name: album_title, value: "Rumours" }
+              - column: { name: artist, value: "Fleetwood Mac" }
+              - column: { name: label, value: "Warner Records" }
+              - column: { name: price, valueNumeric: 1799.00 }
+              - column: { name: release_year, valueNumeric: 1977 }
+              - column: { name: genre, value: "Rock" }
+              - column: { name: duration_minutes, valueNumeric: 40 }
+              - column: { name: cover_url, value: "/covers/rumours.jpg" }
+              - column: { name: description, value: "Альбом, створений у період складних стосунків учасників гурту." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 6 }
+              - column: { name: album_title, value: "Thriller" }
+              - column: { name: artist, value: "Michael Jackson" }
+              - column: { name: label, value: "Epic Records" }
+              - column: { name: price, valueNumeric: 1990.00 }
+              - column: { name: release_year, valueNumeric: 1982 }
+              - column: { name: genre, value: "Pop" }
+              - column: { name: duration_minutes, valueNumeric: 42 }
+              - column: { name: cover_url, value: "/covers/thriller.jpg" }
+              - column: { name: description, value: "Найпродаваніший альбом в історії музики." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 7 }
+              - column: { name: album_title, value: "The Chronic" }
+              - column: { name: artist, value: "Dr. Dre" }
+              - column: { name: label, value: "Death Row Records" }
+              - column: { name: price, valueNumeric: 2100.00 }
+              - column: { name: release_year, valueNumeric: 1992 }
+              - column: { name: genre, value: "Hip-Hop" }
+              - column: { name: duration_minutes, valueNumeric: 62 }
+              - column: { name: cover_url, value: "/covers/the-chronic.jpg" }
+              - column: { name: description, value: "Дебютний студійний альбом Dr. Dre, що визначив звучання хіп-хопу 1990-х." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 8 }
+              - column: { name: album_title, value: "Discovery" }
+              - column: { name: artist, value: "Daft Punk" }
+              - column: { name: label, value: "Virgin Records" }
+              - column: { name: price, valueNumeric: 2050.00 }
+              - column: { name: release_year, valueNumeric: 2001 }
+              - column: { name: genre, value: "Electronic" }
+              - column: { name: duration_minutes, valueNumeric: 61 }
+              - column: { name: cover_url, value: "/covers/discovery.jpg" }
+              - column: { name: description, value: "Другий альбом французького дуету, що поєднує хаус і диско." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 9 }
+              - column: { name: album_title, value: "The Four Seasons" }
+              - column: { name: artist, value: "Antonio Vivaldi" }
+              - column: { name: label, value: "Deutsche Grammophon" }
+              - column: { name: price, valueNumeric: 1750.00 }
+              - column: { name: release_year, valueNumeric: 1725 }
+              - column: { name: genre, value: "Classical" }
+              - column: { name: duration_minutes, valueNumeric: 52 }
+              - column: { name: cover_url, value: "/covers/four-seasons.jpg" }
+              - column: { name: description, value: "Цикл скрипкових концертів, присвячений чотирьом порам року." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 10 }
+              - column: { name: album_title, value: "Moanin'" }
+              - column: { name: artist, value: "Art Blakey" }
+              - column: { name: label, value: "Blue Note Records" }
+              - column: { name: price, valueNumeric: 1580.00 }
+              - column: { name: release_year, valueNumeric: 1958 }
+              - column: { name: genre, value: "Jazz" }
+              - column: { name: duration_minutes, valueNumeric: 46 }
+              - column: { name: cover_url, value: "/covers/moanin.jpg" }
+              - column: { name: description, value: "Класика хард-бопу у виконанні The Jazz Messengers." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 11 }
+              - column: { name: album_title, value: "Nevermind" }
+              - column: { name: artist, value: "Nirvana" }
+              - column: { name: label, value: "DGC Records" }
+              - column: { name: price, valueNumeric: 1890.00 }
+              - column: { name: release_year, valueNumeric: 1991 }
+              - column: { name: genre, value: "Grunge" }
+              - column: { name: duration_minutes, valueNumeric: 49 }
+              - column: { name: cover_url, value: "/covers/nevermind.jpg" }
+              - column: { name: description, value: "Альбом, який вивів грандж у мейнстрім." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 12 }
+              - column: { name: album_title, value: "Back in Black" }
+              - column: { name: artist, value: "AC/DC" }
+              - column: { name: label, value: "Atlantic Records" }
+              - column: { name: price, valueNumeric: 1950.00 }
+              - column: { name: release_year, valueNumeric: 1980 }
+              - column: { name: genre, value: "Rock" }
+              - column: { name: duration_minutes, valueNumeric: 42 }
+              - column: { name: cover_url, value: "/covers/back-in-black.jpg" }
+              - column: { name: description, value: "Один із найбільш продаваних рок-альбомів усіх часів." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 13 }
+              - column: { name: album_title, value: "Purple Rain" }
+              - column: { name: artist, value: "Prince" }
+              - column: { name: label, value: "Warner Records" }
+              - column: { name: price, valueNumeric: 1850.00 }
+              - column: { name: release_year, valueNumeric: 1984 }
+              - column: { name: genre, value: "Pop" }
+              - column: { name: duration_minutes, valueNumeric: 44 }
+              - column: { name: cover_url, value: "/covers/purple-rain.jpg" }
+              - column: { name: description, value: "Саундтрек і однойменний альбом, що поєднує поп, рок і фанк." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 14 }
+              - column: { name: album_title, value: "Illmatic" }
+              - column: { name: artist, value: "Nas" }
+              - column: { name: label, value: "Columbia Records" }
+              - column: { name: price, valueNumeric: 2000.00 }
+              - column: { name: release_year, valueNumeric: 1994 }
+              - column: { name: genre, value: "Hip-Hop" }
+              - column: { name: duration_minutes, valueNumeric: 40 }
+              - column: { name: cover_url, value: "/covers/illmatic.jpg" }
+              - column: { name: description, value: "Дебютний альбом Nas, визнаний класикою східного хіп-хопу." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 15 }
+              - column: { name: album_title, value: "OK Computer" }
+              - column: { name: artist, value: "Radiohead" }
+              - column: { name: label, value: "Parlophone" }
+              - column: { name: price, valueNumeric: 2150.00 }
+              - column: { name: release_year, valueNumeric: 1997 }
+              - column: { name: genre, value: "Alternative Rock" }
+              - column: { name: duration_minutes, valueNumeric: 53 }
+              - column: { name: cover_url, value: "/covers/ok-computer.jpg" }
+              - column: { name: description, value: "Альбом про відчуження та технології на межі тисячоліть." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 16 }
+              - column: { name: album_title, value: "Random Access Memories" }
+              - column: { name: artist, value: "Daft Punk" }
+              - column: { name: label, value: "Columbia Records" }
+              - column: { name: price, valueNumeric: 2300.00 }
+              - column: { name: release_year, valueNumeric: 2013 }
+              - column: { name: genre, value: "Electronic" }
+              - column: { name: duration_minutes, valueNumeric: 74 }
+              - column: { name: cover_url, value: "/covers/random-access-memories.jpg" }
+              - column: { name: description, value: "Альбом, що поєднує електроніку із живими інструментами." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 17 }
+              - column: { name: album_title, value: "The Wall" }
+              - column: { name: artist, value: "Pink Floyd" }
+              - column: { name: label, value: "Harvest Records" }
+              - column: { name: price, valueNumeric: 2250.00 }
+              - column: { name: release_year, valueNumeric: 1979 }
+              - column: { name: genre, value: "Progressive Rock" }
+              - column: { name: duration_minutes, valueNumeric: 81 }
+              - column: { name: cover_url, value: "/covers/the-wall.jpg" }
+              - column: { name: description, value: "Рок-опера про ізоляцію та внутрішню стіну людини." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 18 }
+              - column: { name: album_title, value: "Songs in the Key of Life" }
+              - column: { name: artist, value: "Stevie Wonder" }
+              - column: { name: label, value: "Motown Records" }
+              - column: { name: price, valueNumeric: 1950.00 }
+              - column: { name: release_year, valueNumeric: 1976 }
+              - column: { name: genre, value: "Soul" }
+              - column: { name: duration_minutes, valueNumeric: 105 }
+              - column: { name: cover_url, value: "/covers/key-of-life.jpg" }
+              - column: { name: description, value: "Подвійний альбом, що охоплює соул, фанк і джаз." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 19 }
+              - column: { name: album_title, value: "Legend" }
+              - column: { name: artist, value: "Bob Marley" }
+              - column: { name: label, value: "Island Records" }
+              - column: { name: price, valueNumeric: 1700.00 }
+              - column: { name: release_year, valueNumeric: 1984 }
+              - column: { name: genre, value: "Reggae" }
+              - column: { name: duration_minutes, valueNumeric: 38 }
+              - column: { name: cover_url, value: "/covers/legend.jpg" }
+              - column: { name: description, value: "Компіляція найвідоміших пісень Боба Марлі." }
+        - insert:
+            tableName: vinyl_records
+            columns:
+              - column: { name: id, valueNumeric: 20 }
+              - column: { name: album_title, value: "Blue" }
+              - column: { name: artist, value: "Joni Mitchell" }
+              - column: { name: label, value: "Reprise Records" }
+              - column: { name: price, valueNumeric: 1800.00 }
+              - column: { name: release_year, valueNumeric: 1971 }
+              - column: { name: genre, value: "Folk" }
+              - column: { name: duration_minutes, valueNumeric: 36 }
+              - column: { name: cover_url, value: "/covers/blue.jpg" }
+              - column: { name: description, value: "Інтимний альбом, що вважається вершиною авторської пісні." }
+        - sql:
+            sql: ALTER TABLE vinyl_records ALTER COLUMN id RESTART WITH 21

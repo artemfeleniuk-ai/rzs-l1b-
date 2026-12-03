@@ -1,0 +1,4 @@
+com\ua\vinylstore\service\VinylRecordServiceImplTest.class
+com\ua\vinylstore\web\VinylRecordControllerTest.class
+com\ua\vinylstore\AbstractPostgresIntegrationTest.class
+com\ua\vinylstore\VinylRecordIntegrationTest.class

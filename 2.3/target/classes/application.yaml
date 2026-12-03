@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: vinylstore
+  datasource:
+    url: jdbc:postgresql://localhost:5432/vinylstore
+    username: vinylstore
+    password: vinylstore
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml
+
+server:
+  port: 8080
