@@ -1,0 +1,49 @@
+# CRUD платівок
+
+Запустити застосунок командою `.\mvnw.cmd spring-boot:run` (Windows) або `./mvnw spring-boot:run`. API: `http://localhost:8080/api/vinyl-records`. При запуску додаються п'ять платівок.
+
+## Список і фільтр за жанром
+
+```bash
+curl http://localhost:8080/api/vinyl-records
+curl "http://localhost:8080/api/vinyl-records?genre=Jazz"
+```
+
+## Одна платівка та 404
+
+```bash
+curl -i http://localhost:8080/api/vinyl-records/1
+curl -i http://localhost:8080/api/vinyl-records/999
+```
+
+## Створити (201 Created)
+
+```bash
+curl -i -X POST http://localhost:8080/api/vinyl-records \
+  -H "Content-Type: application/json" \
+  -d '{"albumTitle":"Thriller","artist":"Michael Jackson","label":"Epic Records","price":1990.00,"releaseYear":1982,"genre":"Pop","durationMinutes":42,"coverUrl":"/covers/thriller.jpg","description":"Найпродаваніший альбом в історії музики."}'
+```
+
+## Оновити (200 OK; для відсутнього id — 404)
+
+```bash
+curl -i -X PUT http://localhost:8080/api/vinyl-records/1 \
+  -H "Content-Type: application/json" \
+  -d '{"albumTitle":"Abbey Road (Remastered)","artist":"The Beatles","label":"Apple Records","price":1999.00,"releaseYear":1969,"genre":"Rock","durationMinutes":47,"coverUrl":"/covers/abbey-road.jpg","description":"Оновлене перевидання класичного альбому."}'
+```
+
+## Видалити (204 No Content; для відсутнього id — 404)
+
+```bash
+curl -i -X DELETE http://localhost:8080/api/vinyl-records/2
+```
+
+## Перевірити валідацію
+
+```bash
+curl -i -X POST http://localhost:8080/api/vinyl-records \
+  -H "Content-Type: application/json" \
+  -d '{"albumTitle":" ","artist":"","label":"","price":0,"releaseYear":0,"genre":"","durationMinutes":0}'
+```
+
+Назва альбому, виконавець, лейбл і жанр мають бути непорожніми; ціна, рік випуску й тривалість — додатними.
