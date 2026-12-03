@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/001-create-vinyl-records.yaml
+  - include:
+      file: db/changelog/002-seed-vinyl-records.yaml
+  - include:
+      file: db/changelog/003-vinyl-insights.yaml
+  - include:
+      file: db/changelog/004-vinyl-full-text-search.yaml

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.ua.vinylstore.repository.VinylRecordJpaRepositoryDataJpaTest" time="0.02" tests="3" errors="0" skipped="3" failures="0">
+  <properties/>
+  <testcase name="pageReturnsRequestedSizeMetadataAndSort" classname="com.ua.vinylstore.repository.VinylRecordJpaRepositoryDataJpaTest" time="0.0">
+    <skipped message="disabledWithoutDocker is true and Docker is not available"/>
+    <system-out><![CDATA[23:29:09.818 [main] INFO org.testcontainers.DockerClientFactory -- Testcontainers version: 1.20.6
+23:29:10.374 [main] INFO org.testcontainers.dockerclient.DockerMachineClientProviderStrategy -- docker-machine executable was not found on PATH ([C:\Users\Феленюк\AppData\Local\Temp\opencode\jdk21\jdk-21.0.13.1+2\bin, C:\Windows\system32, C:\Windows, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\Users\Феленюк\AppData\Local\Programs\Python\Python312\Scripts\, C:\Users\Феленюк\AppData\Local\Programs\Python\Python312\, C:\Users\Феленюк\AppData\Local\Programs\Python\Launcher\, C:\Users\Феленюк\AppData\Local\Microsoft\WindowsApps])
+23:29:10.377 [main] ERROR org.testcontainers.dockerclient.DockerClientProviderStrategy -- Could not find a valid Docker environment. Please check configuration. Attempted configurations were:
+As no valid configuration was found, execution cannot continue.
+See https://java.testcontainers.org/on_failure.html for more details.
+]]></system-out>
+  </testcase>
+  <testcase name="derivedFilterFindsGenreIgnoringCase" classname="com.ua.vinylstore.repository.VinylRecordJpaRepositoryDataJpaTest" time="0.0">
+    <skipped message="disabledWithoutDocker is true and Docker is not available"/>
+  </testcase>
+  <testcase name="searchFindsWholeWordsRanksRelevantResultsAndCombinesTerms" classname="com.ua.vinylstore.repository.VinylRecordJpaRepositoryDataJpaTest" time="0.0">
+    <skipped message="disabledWithoutDocker is true and Docker is not available"/>
+  </testcase>
+</testsuite>

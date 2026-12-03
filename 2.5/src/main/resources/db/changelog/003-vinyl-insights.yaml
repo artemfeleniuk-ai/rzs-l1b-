@@ -1,0 +1,21 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-vinyl-catalog-view
+      author: codex
+      changes:
+        - createView:
+            viewName: vinyl_catalog_view
+            replaceIfExists: true
+            selectQuery: SELECT id, album_title, artist, genre, price FROM vinyl_records
+  - changeSet:
+      id: 004-count-vinyl-records-function
+      author: codex
+      changes:
+        - sql:
+            splitStatements: false
+            sql: >
+              CREATE OR REPLACE FUNCTION count_vinyl_records_by_genre(p_genre text)
+              RETURNS BIGINT
+              LANGUAGE SQL
+              STABLE
+              AS $$ SELECT COUNT(*) FROM vinyl_records WHERE LOWER(genre) = LOWER(p_genre) $$

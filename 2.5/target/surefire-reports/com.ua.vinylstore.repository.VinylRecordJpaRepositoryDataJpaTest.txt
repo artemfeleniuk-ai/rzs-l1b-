@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.ua.vinylstore.repository.VinylRecordJpaRepositoryDataJpaTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 0.020 s -- in com.ua.vinylstore.repository.VinylRecordJpaRepositoryDataJpaTest
